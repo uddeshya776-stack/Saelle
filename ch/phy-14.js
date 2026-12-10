@@ -2,7 +2,7 @@
 const F = PCM.F;
 /* ---------- local helpers ---------- */
 const tx = (x, y, html, cls, anchor) => '<text x="' + x + '" y="' + y + '" class="' + (cls || '') + '" text-anchor="' + (anchor || 'middle') + '">' + html + '</text>';
-const sb = (m, s) => m + '<tspan dy="3.5" font-size="0.75em">' + s + '</tspan>';
+const sb = (m, s, r) => m + '<tspan dy="3.5" font-size="0.75em">' + s + '</tspan>' + (r ? '<tspan dy="-3.5">' + r + '</tspan>' : '');
 const dbl = (x, y1, y2, cls) => { const m = (y1 + y2) / 2; return F.ar(x, m, x, y1 + 1, cls || 'k') + F.ar(x, m, x, y2 - 1, cls || 'k'); };
 const ion = (x, y, sg) => F.c(x, y, 7, 'k bgf') + F.t(x, y + 4.5, sg, 'sm');
 const hole = (x, y) => F.c(x, y, 3.6, 'k bgf');
@@ -49,8 +49,8 @@ const figBands = (() => {
   let s = F.ar(14, 196, 14, 24, 'k') + F.t(20, 30, 'E', 'it', 'start');
   const band = (x, y1, y2, filled, label) => F.rect(x - 52, y1, 104, y2 - y1, filled ? 'sh' : 'k', 3) + F.t(x, (y1 + y2) / 2 + 4, label, 'sm');
   s += band(80, 120, 170, true, 'VB') + band(80, 70, 132, false, 'CB');
-  s += band(220, 60, 100, false, 'CB') + band(220, 140, 180, true, 'VB') + dbl(220, 100, 140) + tx(228, 125, sb('E', 'g') + ' &lt; 3 eV', 'sm', 'start');
-  s += band(360, 36, 76, false, 'CB') + band(360, 150, 190, true, 'VB') + dbl(360, 76, 150) + tx(368, 118, sb('E', 'g') + ' &gt; 3 eV', 'sm', 'start');
+  s += band(220, 60, 100, false, 'CB') + band(220, 140, 180, true, 'VB') + dbl(220, 100, 140) + tx(228, 125, sb('E', 'g', ' &lt; 3 eV'), 'sm', 'start');
+  s += band(360, 36, 76, false, 'CB') + band(360, 150, 190, true, 'VB') + dbl(360, 76, 150) + tx(368, 118, sb('E', 'g', ' &gt; 3 eV'), 'sm', 'start');
   s += F.t(80, 214, '(a) metal: overlap', 'sm') + F.t(220, 214, '(b) semiconductor', 'sm') + F.t(360, 214, '(c) insulator', 'sm');
   return F.svg(440, 222, s, 'Energy bands: in a metal the valence and conduction bands overlap; a semiconductor has a small band gap of less than 3 eV; an insulator has a large band gap of more than 3 eV');
 })();
@@ -72,11 +72,11 @@ const figDopedBands = (() => {
   let s = F.rect(30, 30, 160, 34, 'k', 3) + F.rect(30, 140, 160, 34, 'sh', 3) + F.t(38, 51, 'CB', 'sm', 'start') + F.t(38, 161, 'VB', 'sm', 'start');
   [80, 105, 130, 155, 178].forEach(x => { s += elec(x, 47); });
   [100, 150].forEach(x => { s += hole(x, 157); });
-  s += F.ln(40, 76, 180, 76, 'b d') + tx(196, 80, sb('E', 'D') + ' (donor)', 'sm', 'start');
+  s += F.ln(40, 76, 180, 76, 'b d') + tx(196, 80, sb('E', 'D', ' (donor)'), 'sm', 'start');
   s += F.rect(250, 30, 160, 34, 'k', 3) + F.rect(250, 140, 160, 34, 'sh', 3) + F.t(258, 51, 'CB', 'sm', 'start') + F.t(258, 161, 'VB', 'sm', 'start');
   [320, 370].forEach(x => { s += elec(x, 47); });
   [296, 320, 344, 368, 392].forEach(x => { s += hole(x, 157); });
-  s += F.ln(260, 128, 400, 128, 'r d') + tx(330, 120, sb('E', 'A') + ' (acceptor)', 'sm');
+  s += F.ln(260, 128, 400, 128, 'r d') + tx(330, 120, sb('E', 'A', ' (acceptor)'), 'sm');
   s += F.t(110, 198, '(a) n-type', 'sm') + F.t(330, 198, '(b) p-type', 'sm');
   return F.svg(440, 206, s, 'Energy bands of doped silicon: in n-type a donor level lies just below the conduction band, which holds many electrons; in p-type an acceptor level lies just above the valence band, which holds many holes');
 })();
@@ -90,7 +90,7 @@ const figJunction = (() => {
   });
   s += F.ar(248, 134, 192, 134, 'r') + F.t(220, 152, 'E (n se p)', 'sm');
   s += F.p('M40,232 L190,232 C215,232 225,184 250,184 L400,184', 'a') + F.t(40, 176, 'potential V(x)', 'sm', 'start');
-  s += dbl(414, 184, 232, 'k') + tx(406, 214, sb('V', '0') + ' (barrier)', 'sm', 'end');
+  s += dbl(414, 184, 232, 'k') + tx(406, 214, sb('V', '0', ' (barrier)'), 'sm', 'end');
   return F.svg(440, 244, s, 'p-n junction: holes on the p side, electrons on the n side, and a depletion region in the middle holding only fixed negative ions on the p side and positive ions on the n side; the field points from n to p and the potential rises by V0 from p to n');
 })();
 const figBias = (() => {
@@ -114,7 +114,7 @@ const figIV = (() => {
   for (let x = O[0]; x >= 86; x -= 2) r += ' L' + x + ',' + (O[1] + 18 * (1 - Math.exp(-(O[0] - x) / 6))).toFixed(1);
   s += F.p(r + ' C80,170 76,200 72,246', 'a');
   s += F.ln(355, 146, 355, 154, 'k') + F.t(355, 170, '≈ 0.7 V (Si)', 'sm');
-  s += F.ln(84, 146, 84, 154, 'k') + tx(84, 140, sb('V', 'br') + ' (breakdown)', 'sm');
+  s += F.ln(84, 146, 84, 154, 'k') + tx(84, 140, sb('V', 'br', ' (breakdown)'), 'sm');
   s += F.t(256, 24, 'I (mA)', 'sm', 'start') + F.t(256, 250, 'I (μA)', 'sm', 'start') + F.t(432, 142, 'V', 'it', 'end');
   s += F.t(300, 70, 'forward bias', 'sm') + F.t(170, 198, 'reverse: sirf μA', 'sm');
   return F.svg(440, 258, s, 'Diode I-V characteristic: in forward bias the current stays near zero until about 0.7 V and then rises steeply in milliamperes; in reverse bias a tiny almost constant current in microamperes flows until breakdown, where it rises sharply');
