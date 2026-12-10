@@ -54,7 +54,7 @@
       for (const it of list) {
         while (stack.length > it.d + 1) html += '</li></' + stack.pop() + '>';
         if (stack.length === it.d + 1 && stack[stack.length - 1] !== it.t) html += '</li></' + stack.pop() + '>';
-        if (stack.length < it.d + 1) { html += '<' + it.t + '>'; stack.push(it.t); }
+        if (stack.length < it.d + 1) { html += '<' + it.t + (it.n > 1 ? ' start="' + it.n + '"' : '') + '>'; stack.push(it.t); }
         else html += '</li>';
         html += '<li>' + inl(it.x);
       }
@@ -104,7 +104,7 @@
       if ((m = line.match(/^(\s*)(-|\d+[.)])\s+(.*)$/))) {
         if (!list) flush();
         list = list || [];
-        list.push({ d: Math.min(2, Math.floor(m[1].length / 2)), t: m[2] === '-' ? 'ul' : 'ol', x: m[3] });
+        list.push({ d: Math.min(2, Math.floor(m[1].length / 2)), t: m[2] === '-' ? 'ul' : 'ol', x: m[3], n: m[2] === '-' ? 1 : parseInt(m[2], 10) });
         continue;
       }
       if (list && /^\s{2,}\S/.test(raw)) { list[list.length - 1].x += ' ' + line.trim(); continue; }
