@@ -97,7 +97,8 @@ $$V = \frac{W_{\infty\to P}}{q_0}$$
 
 ## Point charge ka potential (derivation, 3 marks)
 Charge $q$ origin pe. Unit positive charge ko infinity se distance $r$ tak laao. Kisi beech ke point $r'$ pe external force = field force ke barabar aur opposite: $F_{ext} = -\dfrac{kq}{r'^2}$ (radially). Choti displacement $dr'$ (andar ki taraf, $dr'$ negative):
-$$V = -\int_\infty^r \vec E\cdot d\vec r' = -\int_\infty^r \frac{kq}{r'^2}\,dr' = -kq\left[-\frac{1}{r'}\right]_\infty^r$$
+$$V = -\int_\infty^r \vec E\cdot d\vec r' = -\int_\infty^r \frac{kq}{r'^2}\,dr'$$
+$$= -kq\left[-\frac{1}{r'}\right]_\infty^r$$
 $$V = \frac{1}{4\pi\varepsilon_0}\,\frac{q}{r}$$
 - $q>0$: V positive, $q<0$: V negative. $V\propto1/r$ (field $\propto1/r^2$).
 - Infinity pe $V=0$ (reference).
@@ -225,9 +226,9 @@ $$U(\theta) = -pE\cos\theta = -\vec p\cdot\vec E$$
 - **Bound charges:** dielectric (insulator) me charges atoms/molecules se bandhe hain, sirf thoda khisak sakte hain.
 
 ## Dielectric me kya hota hai
-**Non-polar molecules** ($O_2$, $N_2$, $H_2$): positive aur negative charge ka centre same jagah, dipole moment zero. Field lagao to centres thoda alag ho jaate hain: **induced dipole**.
+**Non-polar molecules** ($\ce{O2}$, $\ce{N2}$, $\ce{H2}$): positive aur negative charge ka centre same jagah, dipole moment zero. Field lagao to centres thoda alag ho jaate hain: **induced dipole**.
 
-**Polar molecules** ($H_2O$, $HCl$, $NH_3$): permanent dipole moment, par randomly oriented, net zero. Field lagao to dipoles field ke along **align** hote hain.
+**Polar molecules** ($\ce{H2O}$, $\ce{HCl}$, $\ce{NH3}$): permanent dipole moment, par randomly oriented, net zero. Field lagao to dipoles field ke along **align** hote hain.
 
 Dono case me dielectric **polarise** ho jaata hai: **Polarisation P** = dipole moment per unit volume.
 
@@ -488,8 +489,8 @@ Why is the electric field always perpendicular to an equipotential surface? Why 
 === L1 vsa 2 | Polar and non-polar
 Distinguish between polar and non-polar molecules with one example each. What happens to each in an external electric field?
 >>
-- **Non-polar:** +ve aur −ve charge ke centres same jagah, permanent dipole moment zero (e.g. $O_2$, $N_2$, $H_2$). Field me centres alag hote hain: induced dipole bante hain (1).
-- **Polar:** centres alag, permanent dipole moment (e.g. $H_2O$, $HCl$). Bina field random orientation, net zero; field me dipoles field ke along align hote hain (1).
+- **Non-polar:** +ve aur −ve charge ke centres same jagah, permanent dipole moment zero (e.g. $\ce{O2}$, $\ce{N2}$, $\ce{H2}$). Field me centres alag hote hain: induced dipole bante hain (1).
+- **Polar:** centres alag, permanent dipole moment (e.g. $\ce{H2O}$, $\ce{HCl}$). Bina field random orientation, net zero; field me dipoles field ke along align hote hain (1).
 
 === L2 sa 3 | Zero potential points
 Two charges $5\times10^{-8}$ C and $-3\times10^{-8}$ C are 16 cm apart. At what points on the line joining them is the electric potential zero? (Take potential at infinity zero.)

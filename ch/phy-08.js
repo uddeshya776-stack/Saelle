@@ -108,7 +108,8 @@ Circular plates, radius 12 cm, gap 5 cm, charging current 0.15 A constant.
 
 ## Wave equation
 z-direction me chalti wave, $\vec E$ x-direction me:
-$$E_x = E_0\sin(kz - \omega t),\qquad B_y = B_0\sin(kz - \omega t)$$
+$$E_x = E_0\sin(kz - \omega t)$$
+$$B_y = B_0\sin(kz - \omega t)$$
 $k = \dfrac{2\pi}{\lambda}$, $\omega = 2\pi\nu$, $c = \dfrac\omega k = \nu\lambda$.
 
 ## Examples (NCERT)
@@ -147,7 +148,7 @@ Wavelength **badhte** order me: **G**amma, **X**-ray, **U**V, **V**isible, **I**
 ` },
 { id: 'max', lv: 4, t: 'Max level: tricky patterns', md: R`
 ## Pattern 1: Equation se sab nikaalna (NCERT)
-$\vec E = 3.1\cos\left[(1.8\text{ rad/m})y + (5.4\times10^8\text{ rad/s})t\right]\hat i$ N/C.
+$\vec E = 3.1\cos[(1.8\text{ rad/m})\,y + (5.4\times10^8\text{ rad/s})\,t]\,\hat i$ N/C.
 - Direction: $(ky + \omega t)$ me **plus** sign, to wave **$-y$** direction me.
 - $\lambda = \dfrac{2\pi}{k} = \dfrac{2\pi}{1.8} = 3.49$ m; $\nu = \dfrac{\omega}{2\pi} = 86$ MHz (check: $\omega/k = 3\times10^8$ ✓).
 - $B_0 = E_0/c = 1.03\times10^{-8}$ T. $\vec B$ direction: $\hat i\times\vec B$ ko $-\hat j$ dena chahiye, to $\vec B$ $\pm\hat k$ me (phase ke hisaab se).
@@ -439,7 +440,7 @@ Ultraviolet radiation from the Sun has wavelengths from about 400 nm down to 1 n
 (iv) LASIK eye surgery (ya medical tools ko sterilise karna).
 
 === L4 sa 3 | Wave from its equation
-The electric field of an EM wave in vacuum is $\vec E = 3.1\cos\left[(1.8\text{ rad/m})y + (5.4\times10^8\text{ rad/s})t\right]\hat i$ N/C. Find (a) the direction of propagation, (b) the wavelength, (c) the frequency, (d) the amplitude of the magnetic field.
+The electric field of an EM wave in vacuum is $\vec E = 3.1\cos[(1.8\text{ rad/m})\,y + (5.4\times10^8\text{ rad/s})\,t]\,\hat i$ N/C. Find (a) the direction of propagation, (b) the wavelength, (c) the frequency, (d) the amplitude of the magnetic field.
 >> (a) $-y$ (b) 3.49 m (c) 86 MHz (d) $1.03\times10^{-8}$ T
 (a) $(ky + \omega t)$: wave $-y$ direction me (½).
 (b) $\lambda = 2\pi/k = 2\pi/1.8 = 3.49$ m (1).

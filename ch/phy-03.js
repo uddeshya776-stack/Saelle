@@ -85,7 +85,7 @@ les: [
 { id: 'basics', lv: 0, t: 'Current kya hai + Class 10 recap', md: R`
 ## Current = charge ka flow rate
 Pipe me paani jitni tezi se behta hai, wire me charge waise behta hai:
-$$I = \frac{q}{t}\qquad(\text{steady current}),\qquad I = \frac{dq}{dt}\ (\text{general})$$
+$$I = \frac{q}{t}\ \ (\text{steady}),\qquad I = \frac{dq}{dt}\ \ (\text{general})$$
 - Unit: **ampere** (A) = C/s. Scalar (direction hai par vector addition nahi hota).
 - **Conventional current** ki direction = positive charge ki direction. Metal me asal me electrons chalte hain, ulti direction me.
 - 1 A me har second lagbhag $6.25\times10^{18}$ electrons kisi cross-section se guzarte hain ($1/1.6\times10^{-19}$).
@@ -141,7 +141,8 @@ Unit: m² V⁻¹ s⁻¹. Per unit field kitni drift velocity milti hai.
 
 ## Example (NCERT)
 Copper wire, $A = 1.0\times10^{-7}$ m², $I = 1.5$ A, $n = 8.5\times10^{28}$ m⁻³:
-$$v_d = \frac{I}{neA} = \frac{1.5}{8.5\times10^{28}\times1.6\times10^{-19}\times10^{-7}} = 1.1\times10^{-3}\ \text{m/s}$$
+Pehle denominator: $neA = 8.5\times10^{28}\times1.6\times10^{-19}\times10^{-7} = 1.36\times10^{3}$
+$$v_d = \frac{I}{neA} = \frac{1.5}{1.36\times10^{3}} = 1.1\times10^{-3}\ \text{m/s}$$
 Sirf **1 mm per second**!
 
 !> Itni slow drift ke bawajood switch dabate hi bulb kyun jalta hai? Kyunki **electric field** poore circuit me lagbhag light ki speed se ban jaata hai, aur har jagah ke electrons ek saath drift shuru kar dete hain. Bulb ke filament ke electrons ko battery se aana nahi padta.
@@ -167,7 +168,8 @@ $$R = \rho\frac lA$$
 
 ## Example
 Copper: $\rho = 1.7\times10^{-8}\ \Omega$ m, $n = 8.5\times10^{28}$. Relaxation time:
-$$\tau = \frac{m}{ne^2\rho} = \frac{9.1\times10^{-31}}{8.5\times10^{28}\times(1.6\times10^{-19})^2\times1.7\times10^{-8}} \approx 2.5\times10^{-14}\ \text{s}$$
+Denominator: $ne^2\rho = 8.5\times10^{28}\times(1.6\times10^{-19})^2\times1.7\times10^{-8} = 3.7\times10^{-17}$
+$$\tau = \frac{m}{ne^2\rho} = \frac{9.1\times10^{-31}}{3.7\times10^{-17}} \approx 2.5\times10^{-14}\ \text{s}$$
 
 !> "Resistance aur resistivity" ka farak exam me poochha jaata hai. Wire kaat ke aadha karo: $R$ aadha, $\rho$ same.
 
@@ -194,7 +196,8 @@ Metals (fixed temperature pe): V-I graph **straight line through origin**, slope
 ` },
 { id: 'temp', lv: 1, t: 'Resistivity aur temperature', md: R`
 ## Metals
-$$\rho_T = \rho_0\left[1+\alpha(T-T_0)\right]\qquad R_T = R_0\left[1+\alpha(T-T_0)\right]$$
+$$\rho_T = \rho_0\left[1+\alpha(T-T_0)\right]$$
+$$R_T = R_0\left[1+\alpha(T-T_0)\right]$$
 **Temperature coefficient of resistivity** $\alpha$: per degree rise me resistivity ka fractional change. Metals ke liye **positive** (copper $\approx4\times10^{-3}$ °C⁻¹).
 $$\alpha = \frac{R_2-R_1}{R_1(T_2-T_1)}$$
 [[fig:rt|Teen tarah ke materials]]
@@ -279,7 +282,8 @@ Ye ek single cell jaisa hai: $E_{eq} = E_1 + E_2$, $r_{eq} = r_1 + r_2$.
 
 ## Parallel (derivation)
 $B_1$ pe current bant-ta hai: $I = I_1 + I_2$. Dono cells ke across same $V$:
-$$V = E_1 - I_1r_1 = E_2 - I_2r_2\ \Rightarrow\ I_1 = \frac{E_1-V}{r_1},\ I_2 = \frac{E_2-V}{r_2}$$
+$$V = E_1 - I_1r_1 = E_2 - I_2r_2$$
+$$\Rightarrow\ I_1 = \frac{E_1-V}{r_1},\quad I_2 = \frac{E_2-V}{r_2}$$
 Add karo: $I = \dfrac{E_1}{r_1}+\dfrac{E_2}{r_2} - V\left(\dfrac1{r_1}+\dfrac1{r_2}\right)$, to
 $$V = \frac{E_1r_2+E_2r_1}{r_1+r_2} - I\frac{r_1r_2}{r_1+r_2}$$
 $$E_{eq} = \frac{E_1r_2+E_2r_1}{r_1+r_2},\qquad \frac1{r_{eq}} = \frac1{r_1}+\frac1{r_2}$$
@@ -539,13 +543,14 @@ Using the concept of drift velocity, derive Ohm's law and show that the resistiv
 A copper wire of cross-sectional area 2 mm² carries a current of 2 A. Find the drift speed of electrons. ($n = 8.5\times10^{28}$ m⁻³)
 >> $7.4\times10^{-5}$ m/s
 $A = 2\times10^{-6}$ m².
-$v_d = \dfrac{I}{neA} = \dfrac{2}{8.5\times10^{28}\times1.6\times10^{-19}\times2\times10^{-6}} = \dfrac{2}{2.72\times10^4} = 7.4\times10^{-5}$ m/s
+$neA = 8.5\times10^{28}\times1.6\times10^{-19}\times2\times10^{-6} = 2.72\times10^{4}$
+$v_d = \dfrac{I}{neA} = \dfrac{2}{2.72\times10^4} = 7.4\times10^{-5}$ m/s
 
 === L2 vsa 2 | Relaxation time
 The resistivity of copper is $1.7\times10^{-8}\ \Omega$ m and the number density of free electrons is $8.5\times10^{28}$ m⁻³. Estimate the relaxation time. ($m = 9.1\times10^{-31}$ kg, $e = 1.6\times10^{-19}$ C)
 >> $2.5\times10^{-14}$ s
-$\tau = \dfrac{m}{ne^2\rho} = \dfrac{9.1\times10^{-31}}{8.5\times10^{28}\times2.56\times10^{-38}\times1.7\times10^{-8}}$
-Denominator $= 3.7\times10^{-17}$, to $\tau\approx2.5\times10^{-14}$ s.
+$\tau = \dfrac{m}{ne^2\rho}$. Denominator: $ne^2\rho = 8.5\times10^{28}\times2.56\times10^{-38}\times1.7\times10^{-8} = 3.7\times10^{-17}$
+To $\tau = \dfrac{9.1\times10^{-31}}{3.7\times10^{-17}}\approx2.5\times10^{-14}$ s.
 
 === L2 mcq | Mobility numerical
 Electrons in a conductor acquire a drift speed of $7.5\times10^{-4}$ m/s in an electric field of 3 V/m. Their mobility is:
@@ -579,7 +584,7 @@ Series me same current, $P = I^2R$, to zyada resistance wala, yaani **60 W bulb*
 An electric heater of 1 kW is used for 2 hours every day. Find the electrical energy consumed in 30 days and the cost at ₹7 per kWh.
 >> 60 kWh, ₹420
 Energy $= P\times t = 1\text{ kW}\times(2\times30)\text{ h} = 60$ kWh.
-Cost $= 60\times7 = ₹420$.
+Cost $= 60\times7 =$ ₹420.
 
 === L2 sa 3 | Cells in series
 Two cells of emf $E_1$, $E_2$ and internal resistances $r_1$, $r_2$ are connected in series. Derive the expressions for the equivalent emf and internal resistance. What changes if one cell is reversed?

@@ -200,7 +200,8 @@ Radius $R$ ka loop, current $I$. Axis pe point P, centre se $x$ door. Loop ka el
 - $d\vec B$ ke do components: axis ke **perpendicular** ($dB_\perp$) aur axis ke **along** ($dB\cos\theta$).
 - Diametrically opposite elements ke perpendicular components **cancel** ho jaate hain. Sirf axial components jud-te hain.
 - $\cos\theta = \dfrac{R}{\sqrt{x^2+R^2}}$:
-$$B = \oint dB\cos\theta = \frac{\mu_0 I}{4\pi}\,\frac{R}{(x^2+R^2)^{3/2}}\oint dl = \frac{\mu_0 I}{4\pi}\,\frac{R\cdot2\pi R}{(x^2+R^2)^{3/2}}$$
+$$B = \oint dB\cos\theta = \frac{\mu_0 I}{4\pi}\,\frac{R}{(x^2+R^2)^{3/2}}\oint dl$$
+$$= \frac{\mu_0 I}{4\pi}\,\frac{R\cdot2\pi R}{(x^2+R^2)^{3/2}}$$
 $$B = \frac{\mu_0 IR^2}{2(x^2+R^2)^{3/2}}$$
 - $N$ turns: $N$ se multiply.
 - Direction: axis ke along. **Right-hand rule:** ungliyan current ki direction me modo, angootha field batata hai.

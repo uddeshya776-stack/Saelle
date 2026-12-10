@@ -120,7 +120,9 @@ Square loop, side 10 cm, resistance 0.5 Ω, field 0.10 T loop ke normal se 45° 
 
 ## Example 2 (NCERT)
 Lamba solenoid, 15 turns/cm, andar chhota loop (area 2.0 cm², axis ke perpendicular). Solenoid ka current 0.1 s me 2 A se 4 A.
-$$\varepsilon = \frac{d\Phi}{dt} = \mu_0nA\frac{dI}{dt} = 4\pi\times10^{-7}\times1500\times2\times10^{-4}\times\frac{2}{0.1} = 7.5\times10^{-6}\text{ V}$$
+$$\varepsilon = \frac{d\Phi}{dt} = \mu_0nA\frac{dI}{dt}$$
+$$= 4\pi\times10^{-7}\times1500\times2\times10^{-4}\times\frac{2}{0.1}$$
+$$= 7.5\times10^{-6}\text{ V}$$
 
 ?> 100 turns ki coil, flux 0.1 s me $2\times10^{-3}$ Wb se zero. Average emf? || $\varepsilon = N\dfrac{\Delta\Phi}{\Delta t} = 100\times\dfrac{2\times10^{-3}}{0.1} = 2$ V.
 ` },

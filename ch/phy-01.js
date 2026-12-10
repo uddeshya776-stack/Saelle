@@ -135,7 +135,8 @@ Ragadne se charge **banta nahi**, sirf **electrons transfer** hote hain.
 **2. Conservation:** isolated system ka total charge constant rehta hai. Charge sirf transfer hota hai, create ya destroy nahi.
 
 **3. Quantization:** kisi body ka charge hamesha $e$ ka integer multiple hota hai:
-$$q = \pm\,ne,\qquad n = 0,1,2,\dots,\qquad e = 1.6\times10^{-19}\ \text{C}$$
+$$q = \pm\,ne\qquad(n = 0,1,2,\dots)$$
+jahan $e = 1.6\times10^{-19}$ C.
 Isliye $2.4\times10^{-19}$ C possible nahi (n = 1.5 aayega).
 
 > Badi (macroscopic) bodies pe $n$ bahut bada hota hai ($1\,\mu C$ me lagbhag $6\times10^{12}$ electrons), isliye charge continuous lagta hai aur quantization ignore kar dete hain.
@@ -146,7 +147,8 @@ Isliye $2.4\times10^{-19}$ C possible nahi (n = 1.5 aayega).
 { id: 'coulomb', lv: 1, t: "Coulomb's law", md: R`
 ## Statement
 Do **point charges** ke beech ka force unke charges ke product ke proportional aur distance ke square ke inversely proportional hota hai, aur dono ko jodne wali line ke along lagta hai.
-$$F = k\,\frac{|q_1q_2|}{r^2},\qquad k = \frac{1}{4\pi\varepsilon_0} = 9\times10^{9}\ \text{N m}^2\,\text{C}^{-2}$$
+$$F = k\,\frac{|q_1q_2|}{r^2}$$
+$$k = \frac{1}{4\pi\varepsilon_0} = 9\times10^{9}\ \text{N m}^2\,\text{C}^{-2}$$
 - $\varepsilon_0 = 8.854\times10^{-12}\ \text{C}^2\,\text{N}^{-1}\,\text{m}^{-2}$ (permittivity of free space).
 - **Point charge:** charged body jiska size, beech ki distance ke comparison me negligible ho.
 
@@ -161,7 +163,8 @@ Vacuum me 1 m door rakhe do equal charges agar ek dusre pe $9\times10^9$ N force
 
 ## Medium ka effect
 Medium me force $K$ guna kam ho jaata hai:
-$$F_{\text{medium}} = \frac{1}{4\pi\varepsilon_0K}\,\frac{q_1q_2}{r^2} = \frac{F_{\text{vacuum}}}{K},\qquad K=\varepsilon_r=\frac{\varepsilon}{\varepsilon_0}$$
+$$F_{\text{medium}} = \frac{1}{4\pi\varepsilon_0K}\,\frac{q_1q_2}{r^2} = \frac{F_{\text{vacuum}}}{K}$$
+$$K=\varepsilon_r=\frac{\varepsilon}{\varepsilon_0}$$
 - Vacuum: $K=1$ (air ≈ 1). Water: $K\approx80$, isliye water me $Na^+$ aur $Cl^-$ ka attraction 80 guna kam, aur salt ghul jaata hai. Metal: $K=\infty$.
 
 ## Gravity se comparison
@@ -191,7 +194,8 @@ $$\vec F_1 = \vec F_{12}+\vec F_{13}+\dots+\vec F_{1n}$$
 ## Example 1: equilateral triangle
 Teen equal charges $q$, side $a$. Ek charge pe net force?
 Har force $F_0 = kq^2/a^2$, dono ke beech $60^\circ$:
-$$F = \sqrt{F_0^2+F_0^2+2F_0^2\cos60^\circ} = \sqrt3\,F_0 = \frac{\sqrt3\,kq^2}{a^2}$$
+$$F = \sqrt{F_0^2+F_0^2+2F_0^2\cos60^\circ}$$
+$$= \sqrt3\,F_0 = \frac{\sqrt3\,kq^2}{a^2}$$
 Direction: us corner ke angle bisector ke along, triangle se bahar ki taraf.
 
 => Triangle ke **centroid** pe koi charge rakho to net force zero (teen equal forces, $120^\circ$ pe). Square ke centre pe bhi chaaron equal charges ka force zero.
@@ -276,9 +280,11 @@ Unit: C m. Net charge zero, par field zero nahi (dono charges alag points pe hai
 ## Axial line pe field (derivation, 3 marks)
 [[fig:dipole-axial|Axial point P aur equatorial point Q]]
 Point P axis pe, centre O se $r$ distance pe, $+q$ ki side. $+q$ se distance $(r-a)$, $-q$ se $(r+a)$.
-$$E_{+q}=\frac{1}{4\pi\varepsilon_0}\frac{q}{(r-a)^2}\ (\text{along }\hat p),\qquad E_{-q}=\frac{1}{4\pi\varepsilon_0}\frac{q}{(r+a)^2}\ (\text{along }-\hat p)$$
+$$E_{+q}=\frac{1}{4\pi\varepsilon_0}\frac{q}{(r-a)^2}\ \ (\text{along }\hat p)$$
+$$E_{-q}=\frac{1}{4\pi\varepsilon_0}\frac{q}{(r+a)^2}\ \ (\text{along }-\hat p)$$
 $E_{+q}>E_{-q}$, to net field $\hat p$ ki direction me:
-$$E = \frac{q}{4\pi\varepsilon_0}\left[\frac{1}{(r-a)^2}-\frac{1}{(r+a)^2}\right]=\frac{q}{4\pi\varepsilon_0}\cdot\frac{4ar}{(r^2-a^2)^2}$$
+$$E = \frac{q}{4\pi\varepsilon_0}\left[\frac{1}{(r-a)^2}-\frac{1}{(r+a)^2}\right]$$
+$$=\frac{q}{4\pi\varepsilon_0}\cdot\frac{4ar}{(r^2-a^2)^2}$$
 $$\vec E_{axial}=\frac{1}{4\pi\varepsilon_0}\,\frac{2\vec p\,r}{(r^2-a^2)^2}\ \xrightarrow{\ r\gg a\ }\ \frac{1}{4\pi\varepsilon_0}\,\frac{2\vec p}{r^3}$$
 
 ## Equatorial line pe field (derivation, 3 marks)

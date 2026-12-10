@@ -195,7 +195,7 @@ Solenoid, $n = 1000$ m⁻¹, $I = 2$ A, core $\mu_r = 400$:
 | Field lines | Andar kam (bahar dhakelta hai) | Andar thodi zyada | Andar bahut ghani |
 | Rod uniform field me | Field ke **perpendicular** | Field ke **along** | Field ke along |
 | Temperature | Lagbhag independent | $\chi\propto1/T$ | $T_c$ ke upar paramagnetic |
-| Examples | Bi, Cu, Pb, Si, paani, NaCl, $N_2$ (STP) | Al, Na, Ca, $O_2$ (STP), $CuCl_2$ | Fe, Co, Ni, Gd |
+| Examples | Bi, Cu, Pb, Si, paani, NaCl, $\ce{N2}$ (STP) | Al, Na, Ca, $\ce{O2}$ (STP), $\ce{CuCl2}$ | Fe, Co, Ni, Gd |
 
 [[fig:mat|Teeno ke paas field lines]]
 

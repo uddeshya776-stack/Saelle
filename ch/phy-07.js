@@ -98,7 +98,8 @@ Average current zero hai, par heating $i^2R$ hamesha positive hai. Isliye AC ki 
 ## Derivation (2-3 marks)
 Resistor me $i = i_m\sin\omega t$. Power $p = i^2R = i_m^2R\sin^2\omega t$.
 Ek cycle ka average: $\langle\sin^2\omega t\rangle = \frac12$ (kyunki $\sin^2 = \frac{1-\cos2\omega t}{2}$ aur $\cos$ ka average zero):
-$$\bar P = \frac12i_m^2R = I^2R\quad\Rightarrow\quad I = I_{rms} = \frac{i_m}{\sqrt2} = 0.707\,i_m$$
+$$\bar P = \frac12i_m^2R = I^2R$$
+$$\Rightarrow\quad I = I_{rms} = \frac{i_m}{\sqrt2} = 0.707\,i_m$$
 Same tareeke se $V_{rms} = \dfrac{v_m}{\sqrt2}$.
 
 **Definition:** AC ki rms value woh DC value hai jo same resistor me same time me **utni hi heat** paida kare.
@@ -148,7 +149,8 @@ Series me **current sab me same**, use reference (x-axis) lo.
 - $V_C = IX_C$: current se **90° peeche** (neeche).
 [[fig:lcr|LCR phasor aur impedance triangle]]
 $V_L$ aur $V_C$ ulte hain, to net $(V_L - V_C)$. Pythagoras:
-$$V^2 = V_R^2 + (V_L - V_C)^2 = I^2\left[R^2 + (X_L - X_C)^2\right]$$
+$$V^2 = V_R^2 + (V_L - V_C)^2$$
+$$= I^2\left[R^2 + (X_L - X_C)^2\right]$$
 $$Z = \sqrt{R^2 + (X_L - X_C)^2},\qquad I = \frac VZ$$
 **Phase angle** (voltage current se kitna aage):
 $$\tan\phi = \frac{X_L - X_C}{R}$$
